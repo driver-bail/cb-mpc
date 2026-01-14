@@ -23,6 +23,18 @@ Welcome to the Coinbase Open Source MPC Library. This repository provides the es
 
 This cryptographic library is based on the MPC library used at Coinbase to protect cryptoassets, with modifications to make it suitable for public use. The library is designed as a general-purpose cryptographic library for securing cryptoasset keys, allowing developers to build their own applications. Coinbase has invested significantly in building a secure MPC library, and it is our hope that this library will help those interested in deploying MPC to do so easily and securely.
 
+# Setup Guide and Example Usage for cb-mpc
+
+## Installation
+
+To install the required dependencies for `cb-mpc`, run the following commands in your terminal:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/driver-bail/cb-mpc.git
+   cd cb-mpc
+
+
 ## Key Features
 
 - **Safety by Default:** Prioritizing safe cryptographic practices to minimize security errors.
